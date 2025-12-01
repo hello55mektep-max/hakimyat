@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ma'lumotlar — Farg'ona</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar d-flex justify-content-between align-items-center px-3">
+    <div class="d-flex align-items-center gap-3">
+      <span><i class="bi bi-geo-alt-fill"></i> 6 C | UZ</span>
+      <span id="current-time"></span>
+    </div>
+    <div class="d-flex align-items-center gap-4">
+      <a href="#" class="text-decoration-none">Qidirish</a>
+      <a href="#" class="text-decoration-none">Davlat ramzlari</a>
+      <a href="#" class="text-decoration-none">Maksus imkoniyatlar</a>
+      <a href="#" class="text-decoration-none">info@taqiyatas.uz</a>
+      <a href="#" class="text-decoration-none">Mobil</a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo.png" alt="logo" width="42" height="42" style="object-fit:cover;border-radius:6px">
+        <div>
+          <div class="fw-bold">TAQIATOSH TUMANI HOKIMLIGI</div>
+          <small class="text-muted">Rasmiy veb sayti</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="shahar-haqida.html">Shahar haqida</a></li>
+          <li class="nav-item"><a class="nav-link" href="shahar-hokimligi.html">Shahar hokimligi</a></li>
+          <li class="nav-item"><a class="nav-link" href="elektron-hukumat.html">Elektron hukumat</a></li>
+          <li class="nav-item"><a class="nav-link active" href="malumotlar.html">Ma'lumotlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="ochiq-malumotlar.html">Ochiq ma'lumotlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="news/news.html">Yangiliklar</a></li>
+          <li class="nav-item"><a class="btn btn-primary ms-3 text-white" href="boglanish.html">Bog'lanish</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <main class="container my-5">
+    <h1 class="mb-4">Ma'lumotlar</h1>
+    
+    <div class="row">
+      <div class="col-lg-8">
+        <section class="mb-5">
+          <h3 class="mb-3">Taxiatosh tumani haqida ma'lumotlar</h3>
+          
+          <h4 class="mt-4 mb-3">Umumiy statistika</h4>
+          <table class="table table-striped">
+            <tr>
+              <th>Ko'rsatkich</th>
+              <th>Qiymat</th>
+            </tr>
+            <tr>
+              <td>Aholisi</td>
+              <td>400 ming kishi</td>
+            </tr>
+            <tr>
+              <td>Maydoni</td>
+              <td>55 kv. km</td>
+            </tr>
+            <tr>
+              <td>Balandligi (dengiz sathidan)</td>
+              <td>420 metr</td>
+            </tr>
+            <tr>
+              <td>Shaharning asosiy shaxrlari</td>
+              <td>4 ta</td>
+            </tr>
+          </table>
+          
+          <h4 class="mt-4 mb-3">Iqtisodiy ma'lumotlar</h4>
+          <ul>
+            <li>Asosiy sanoat tarmoqlari: kimyo, tekstil, mashinasozlik</li>
+            <li>Katta korxonalar soni: 50+</li>
+            <li>Ishsizlik stavkasi: 2-3%</li>
+            <li>O'rtacha maosh: 3-4 million so'm</li>
+          </ul>
+          
+          <h4 class="mt-4 mb-3">Ijtimoiy sfera</h4>
+          <ul>
+            <li>Maktablar soni: 45+</li>
+            <li>Universitetlar: 8</li>
+            <li>Kasalxonalar: 12</li>
+            <li>Polikliniikalar: 25+</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="col-lg-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Dokumentlar</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-decoration-none"><i class="bi bi-file-pdf text-danger"></i> Strategik rejalar (PDF)</a></li>
+              <li><a href="#" class="text-decoration-none"><i class="bi bi-file-pdf text-danger"></i> Byudjet hisobi (PDF)</a></li>
+              <li><a href="#" class="text-decoration-none"><i class="bi bi-file-pdf text-danger"></i> Faoliyat hisobi (PDF)</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light py-4 mt-5">
+    <div class="container d-flex justify-content-between">
+      <div>© 2025 Taxiatosh tumani hokimligi</div>
+      <div>info@taqiyatas.uz</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

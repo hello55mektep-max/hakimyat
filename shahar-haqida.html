@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shahar haqida — Farg'ona</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar d-flex justify-content-between align-items-center px-3">
+    <div class="d-flex align-items-center gap-3">
+      <span><i class="bi bi-geo-alt-fill"></i> 6 C | UZ</span>
+      <span id="current-time"></span>
+    </div>
+    <div class="d-flex align-items-center gap-4">
+      <a href="#" class="text-decoration-none">Qidirish</a>
+      <a href="#" class="text-decoration-none">Davlat ramzlari</a>
+      <a href="#" class="text-decoration-none">Maksus imkoniyatlar</a>
+      <a href="#" class="text-decoration-none">info@fargona.uz</a>
+      <a href="#" class="text-decoration-none">Mobil</a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo.png" alt="logo" width="42" height="42" style="object-fit:cover;border-radius:6px">
+        <div>
+          <div class="fw-bold">FARG'ONA SHAHAR HOKIMLIGI</div>
+          <small class="text-muted">Rasmiy veb sayti</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="shahar-haqida.html">Shahar haqida</a></li>
+          <li class="nav-item"><a class="nav-link" href="shahar-hokimligi.html">Shahar hokimligi</a></li>
+          <li class="nav-item"><a class="nav-link" href="elektron-hukumat.html">Elektron hukumat</a></li>
+          <li class="nav-item"><a class="nav-link" href="malumotlar.html">Ma'lumotlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="ochiq-malumotlar.html">Ochiq ma'lumotlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="news/news.html">Yangiliklar</a></li>
+          <li class="nav-item"><a class="btn btn-primary ms-3 text-white" href="boglanish.html">Bog'lanish</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <main class="container my-5">
+    <div class="row">
+      <div class="col-lg-8">
+        <h1 class="mb-4">Shahar haqida</h1>
+        
+        <section class="mb-5">
+          <h3 class="mb-3">Farg'ona shahrining tarixiy foni</h3>
+          <p>Farg'ona — Farg'ona viloyatining markazidir. Shahar 3 000 yil oldin asos solingan qadimiy shaharlardan biridir. Tarixiy yo'l Ipakzar bo'ylab joylashgan Farg'ona shahar qadim zaman dan tijorat markazidir.</p>
+          
+          <h3 class="mb-3">Geografik joylashuvi</h3>
+          <p>Farg'ona shahar Farg'ona vodiysi markazida, dengiz sathidan 420 metr balandlikda joylashgan. Shahar 4 ta shaxrdan iborat va 400 mingdan ortiq aholisiga ega.</p>
+          
+          <h3 class="mb-3">Ekonomika</h3>
+          <p>Farg'ona shahar kimyo, tekstil, mashinasozlik, maishiy elektronika sanoatining markazidir. Shaharning sanoat potensiali mintaqaning rivojlanishi uchun muhim ahamiyat kasb etadi.</p>
+          
+          <h3 class="mb-3">Madaniyat va turizm</h3>
+          <p>Shaharning qadimiy va boy madaniy merosi turizm uchun katta imkoniyat yaratadi. Bu yerda bir qancha tarixiy joylar va muzeylar joylashgan.</p>
+        </section>
+
+        <section>
+          <h3 class="mb-3">Muhim ma'lumotlar</h3>
+          <ul class="list-group">
+            <li class="list-group-item">Hokimi: Nazarov Vosiljon Shuhratovich</li>
+            <li class="list-group-item">Telefon: 0(373) 243 91 30</li>
+            <li class="list-group-item">Email: info@fargona.uz</li>
+            <li class="list-group-item">Joylashuvi: Farg'ona viloyati, Farg'ona shahar</li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="col-lg-4">
+        <div class="card">
+          <div class="card-body">
+            <h5 class="card-title">Tez havolalar</h5>
+            <ul class="list-unstyled">
+              <li><a href="shahar-hokimligi.html" class="text-decoration-none">Shahar hokimligi</a></li>
+              <li><a href="news/news.html" class="text-decoration-none">Yangiliklar</a></li>
+              <li><a href="elektron-hukumat.html" class="text-decoration-none">Elektron hukumat</a></li>
+              <li><a href="boglanish.html" class="text-decoration-none">Biz bilan bog'lanish</a></li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light py-4 mt-5">
+    <div class="container d-flex justify-content-between">
+      <div>© 2025 Farg'ona shahar hokimligi</div>
+      <div>info@fargona.uz</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

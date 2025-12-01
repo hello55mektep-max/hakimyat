@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bog'lanish — Farg'ona</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Topbar -->
+  <div class="topbar d-flex justify-content-between align-items-center px-3">
+    <div class="d-flex align-items-center gap-3">
+      <span><i class="bi bi-geo-alt-fill"></i> 6 C | UZ</span>
+      <span id="current-time"></span>
+    </div>
+    <div class="d-flex align-items-center gap-4">
+      <a href="#" class="text-decoration-none">Qidirish</a>
+      <a href="#" class="text-decoration-none">Davlat ramzlari</a>
+      <a href="#" class="text-decoration-none">Maksus imkoniyatlar</a>
+      <a href="#" class="text-decoration-none">info@fargona.uz</a>
+      <a href="#" class="text-decoration-none">Mobil</a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/logo.png" alt="logo" width="42" height="42" style="object-fit:cover;border-radius:6px">
+        <div>
+          <div class="fw-bold">FARG'ONA SHAHAR HOKIMLIGI</div>
+          <small class="text-muted">Rasmiy veb sayti</small>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="shahar-haqida.html">Shahar haqida</a></li>
+          <li class="nav-item"><a class="nav-link" href="shahar-hokimligi.html">Shahar hokimligi</a></li>
+          <li class="nav-item"><a class="nav-link" href="elektron-hukumat.html">Elektron hukumat</a></li>
+          <li class="nav-item"><a class="nav-link" href="malumotlar.html">Ma'lumotlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="ochiq-malumotlar.html">Ochiq ma'lumotlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="news/news.html">Yangiliklar</a></li>
+          <li class="nav-item"><a class="btn btn-primary ms-3 text-white active" href="boglanish.html">Bog'lanish</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <main class="container my-5">
+    <h1 class="mb-4">Biz bilan bog'lanish</h1>
+    
+    <div class="row">
+      <div class="col-lg-6">
+        <section class="mb-5">
+          <h3 class="mb-3">Bog'lanish ma'lumotlari</h3>
+          
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-telephone text-primary"></i> Telefon</h5>
+              <p class="card-text"><strong>0(373) 243 91 30</strong> (Ishonch telefoni)</p>
+              <p class="text-muted">Dushanbadan jumagacha 9:00 - 18:00</p>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-envelope text-primary"></i> Email</h5>
+              <p class="card-text"><strong>info@fargona.uz</strong></p>
+              <p class="text-muted">24 soat davomida javob beradi</p>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-geo-alt text-primary"></i> Manzil</h5>
+              <p class="card-text">Farg'ona shahar, Alisher Navai ko'chasi, 1</p>
+              <p class="text-muted">Farg'ona viloyati, O'zbekiston</p>
+            </div>
+          </div>
+
+          <div class="card mb-3">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-clock text-primary"></i> Qabul vaqti</h5>
+              <p class="card-text">
+                Dushanbadan jumagacha<br>
+                09:00 - 12:00 (1-qism)<br>
+                14:00 - 18:00 (2-qism)
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-lg-6">
+        <section class="mb-5">
+          <h3 class="mb-3">Murojaat shakli</h3>
+          
+          <form id="contact-form">
+            <div class="mb-3">
+              <label for="name" class="form-label">F.I.Sh (ism, familiya, otasining ismi)</label>
+              <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email manzil</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="phone" class="form-label">Telefon raqami</label>
+              <input type="tel" class="form-control" id="phone" name="phone" placeholder="+998 XX XXX XX XX">
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">Mavzu</label>
+              <input type="text" class="form-control" id="subject" name="subject" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Xabar</label>
+              <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Yuborish</button>
+          </form>
+        </section>
+      </div>
+    </div>
+
+    <!-- Map section -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <h3 class="mb-3">Bizning joylashuvimiz</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3030.5547816316605!2d71.75437072346912!3d40.38333327108879!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38b2f8e5e5e5e5e5%3A0x8e5e5e5e5e5e5e5e!2sFarg%27ona%20City!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light py-4 mt-5">
+    <div class="container d-flex justify-content-between">
+      <div>© 2025 Farg'ona shahar hokimligi</div>
+      <div>info@fargona.uz</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Rahmat! Sizning murojatingiz qabul qilindi. Tez orada javob beriladi.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
